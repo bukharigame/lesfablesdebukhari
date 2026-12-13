@@ -1,0 +1,11 @@
+Les Fables de Bukhari - version PWA (application installable)
+
+1. Envoyer TOUT le contenu de ce dossier sur un hebergement en HTTPS (OVH, Netlify, GitHub Pages...),
+   par exemple dans le dossier /fables/ de ton site. Le HTTPS est obligatoire pour une PWA.
+2. Ouvrir l'adresse sur le telephone.
+   - Android (Chrome) : menu, "Installer l'application".
+   - iPhone (Safari) : bouton Partager, "Sur l'ecran d'accueil".
+3. Le jeu s'ouvre ensuite en plein ecran et fonctionne hors ligne (apres une premiere visite).
+
+Mise a jour : modifier index.html puis changer "fables-v1" en "fables-v2" dans sw.js.
+Le lien claude.ai ne peut pas etre installe comme PWA : il faut l'heberger soi-meme.
